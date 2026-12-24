@@ -1,0 +1,11 @@
+# Build & IDE artifacts
+.DS_Store
+*.log
+*.apk
+*.aab
+*.docx
+*.drawio
+frontend/build/
+frontend/.dart_tool/
+frontend/android/.gradle/
+frontend/android/local.properties
